@@ -1,0 +1,7 @@
+flask
+pymupdf
+google-generativeai
+python-dotenv
+werkzeug
+gunicorn
+reportlab
