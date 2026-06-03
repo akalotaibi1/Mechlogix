@@ -659,5 +659,3 @@ Double-click `run.bat` — it automatically creates a virtual environment, insta
 
 ---
 
-*Document last updated: May 8, 2026*  
-*Project repository: https://github.com/Nasir650/Mechlogix*
